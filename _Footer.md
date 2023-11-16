@@ -29,4 +29,4 @@ g. GitHub Repository for Code Storage
 Code storage on a GitHub repository stands as an imperative functional requirement, emphasizing version control and collaborative development practices. This ensures that the project remains organized, accessible, and open to collaborative contributions.
 
 2. Non-Functional Requirements
-Beyond the functional realm, the system shoulders non-functional requirements that accentuate its overall performance and user experience.
+Preciseness should be prioritized in order to give students insightful feedback. It should also be able to manage 0 or more entries with efficiency.
