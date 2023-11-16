@@ -3,9 +3,10 @@ In the realm of academia, where the continual growth of programming skills is pa
 
 ##  Major Requirements and Use Cases
 Major Requirements and Use Cases
-In the development of the Automated Judge System for Object-Oriented Programming 1 assignments, a careful consideration of major requirements and use cases forms the cornerstone of project success. These requirements, classified into functional and non-functional categories, collectively define the system's capabilities and user interactions.
+In the development of the Automated Judge System for Object-Oriented Programming 1 assignment, careful consideration of major requirements and use cases forms the cornerstone of project success. These requirements, classified into functional and non-functional categories, collectively define the system's capabilities and user interactions.
 
 1. Functional Requirements
+
 a. Acceptance of Student Submissions
 At the forefront of functional requirements is the efficient acceptance of zipped files containing student submissions. This primary functionality ensures a seamless entry point for students to submit their assignments, laying the foundation for subsequent processing and evaluation.
 
