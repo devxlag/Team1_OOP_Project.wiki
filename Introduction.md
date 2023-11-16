@@ -29,14 +29,12 @@ Key objectives include:
 * Implementing at least three design patterns while adhering to SOLID design principles.
 * Packaging the project as a Maven project.
 
-**Concrete Software Deliverables**
-A complete and operational software system capable of accepting, processing, and evaluating Java assignments in compliance with predefined assignment specifications
+**Concrete Software Deliverables:**   
 
-Detailed PDF Reports: The system will generate well-structured PDF reports for each student submission, containing feedback and an overall score.
-
-The software project will be packaged as a Maven project, making it easier to manage dependencies and build processes.
-
-A comprehensive test suite of classes for system evaluation
+A complete and operational software system capable of accepting, processing, and evaluating Java assignments in compliance with predefined assignment specifications   
+Detailed PDF Reports: The system will generate well-structured PDF reports for each student submission, containing feedback and an overall score.   
+The software project will be packaged as a Maven project, making it easier to manage dependencies and build processes.   
+A comprehensive test suite of classes for system evaluation   * * 
 
 Documentation on system usage.
 
