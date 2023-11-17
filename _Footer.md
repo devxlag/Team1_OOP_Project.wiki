@@ -2,11 +2,8 @@
 Among academics, where it is critical to always improve one's programming abilities, creating an Automated Judge System for Object-Oriented Programming 1 is a critical project. This study dives into the specifics of the project, outlining the Major Requirements and Use Cases that will influence the functionality and user experience of the system. This study provides a thorough roadmap for the design and development phases by looking at user profiles, dependencies, functional and non-functional needs, and possible risks. User-centric design, thorough review, and the complexities of managing submissions are prioritized as the system seeks to expedite the evaluation process and give students rapid, comprehensive feedback. 
 
 
-
-
 ##  Major Requirements and Use Cases
-Major Requirements and Use Cases
-In the development of the Automated Judge System for Object-Oriented Programming 1 assignment, careful consideration of major requirements and use cases forms the cornerstone of project success. These requirements, classified into functional and non-functional categories, collectively define the system's capabilities and user interactions.
+In the development of the Automated Judge System for Object-Oriented Programming 1 assignments, a careful consideration of major requirements and use cases forms the cornerstone of project success. These requirements, classified into functional and non-functional categories, collectively define the system's capabilities and user interactions.
 
 1. Functional Requirements
 
@@ -17,19 +14,19 @@ b. Extraction and Processing
 Integral to the system's functionality is the capability to process zero or more Java files within a student submission. This step is essential for a thorough evaluation, where the system navigates through the submitted code to assess various programming aspects.
 
 c. Comprehensive Evaluation
-A pivotal functional requirement involves subjecting Java classes to a comprehensive evaluation. This multifaceted assessment encompasses critical elements such as naming conventions, types, method behavior, and inheritance hierarchies. By scrutinizing these aspects, the system ensures a holistic and nuanced evaluation of the submitted code.
+Java classes must undergo a thorough review as a crucial functional requirement. Important components including types, inheritance hierarchies, naming conventions, and method behavior are all included in this comprehensive evaluation. By carefully examining these factors, the system guarantees a comprehensive and detailed assessment of the code that is submitted.
 
 d. Report Generation
-The system's obligation to generate a neatly formatted PDF report is not merely a functional requirement but a crucial output. This report serves as the tangible outcome of the evaluation, presenting a list of test results and offering corrective feedback for failed tests. The report, adorned with the student ID, is intelligently stored in the same location as the student's Java files, ensuring easy accessibility.
+It is not only a necessary but also a functional need for the system to produce a well-formatted PDF report. This report, which includes a summary of test results and remedial feedback for tests that failed, functions as the evaluation's concrete product. Featuring the student ID, the report is conveniently kept in the same directory as the student's Java files for quick access.
 
 e. Overall Score Calculation
-A paramount functional requirement is the system's ability to calculate an overall score for each submission using the assignment rubric. Beyond a singular score, a detailed breakdown of marks per test for each class is deemed indispensable. This facet contributes to a nuanced evaluation, offering valuable insights into the performance of individual components.
+The system's ability to use the assignment rubric to determine an overall score for each submission is a crucial functional need. In addition to a single score, a thorough analysis of the marks awarded for each class's tests is considered essential. This aspect adds to a more complex analysis by providing insightful information about how well each component performs on its own.
 
 f. Test Suite for Performance Evaluation
-Ensuring the system's robustness and scalability is a dedicated test suite designed for performance evaluation. This functional requirement aims to validate the system's efficiency and scalability, crucial for handling varying workloads effectively.
+The system's scalability and resilience are guaranteed via a specific test suite intended for performance assessment. The purpose of this functional criterion is to verify the system's scalability and efficiency, which are essential for managing fluctuating workloads.
 
 g. GitHub Repository for Code Storage
-Code storage on a GitHub repository stands as an imperative functional requirement, emphasizing version control and collaborative development practices. This ensures that the project remains organized, accessible, and open to collaborative contributions.
+One essential functional need that emphasizes version control and collaborative development methods is code storage on a GitHub repository. This guarantees that the project will always be accessible, well-organized, and welcomes team contributions.
 
 2. Non-Functional Requirements
-Preciseness should be prioritized in order to give students insightful feedback. It should also be able to manage 0 or more entries with efficiency.
+Giving precise feedback to students is important for providing them with relevant feedback. Additionally, it must be capable of efficiently handling zero or more entries.
