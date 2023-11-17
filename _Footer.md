@@ -31,7 +31,7 @@ One essential functional need that emphasizes version control and collaborative 
 **Non-Functional Requirements**
 Giving precise feedback to students is important for providing them with relevant feedback. Additionally, it must be capable of efficiently handling zero or more entries.
 
-### Use Cases
+### Use Case
 teams, acting as users, start by submitting zipped files for Assignment 1. The system then processes and evaluates the Java classes within these submissions. This evaluation covers key aspects like naming conventions, data types, and method behavior.
 
 After the assessment, the system generates a clear PDF report, listing test results and offering feedback for improvement. This report is conveniently placed alongside the original Java files, making it easy for teams to access and understand their performance.
