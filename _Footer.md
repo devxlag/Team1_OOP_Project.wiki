@@ -1,11 +1,11 @@
-# Analysis of Automated Judge System for Object-Oriented Programming 1 Assignments
+**# Analysis of Automated Judge System for Object-Oriented Programming 1 Assignments**
 Among academics, where it is critical to always improve one's programming abilities, creating an Automated Judge System for Object-Oriented Programming 1 is a critical project. This study dives into the specifics of the project, outlining the Major Requirements and Use Cases that will influence the functionality and user experience of the system. This study provides a thorough roadmap for the design and development phases by looking at user profiles, dependencies, functional and non-functional needs, and possible risks. User-centric design, thorough review, and the complexities of managing submissions are prioritized as the system seeks to expedite the evaluation process and give students rapid, comprehensive feedback. 
 
 
 ##  Major Requirements and Use Cases
 In the development of the Automated Judge System for Object-Oriented Programming 1 assignments, a careful consideration of major requirements and use cases forms the cornerstone of project success. These requirements, classified into functional and non-functional categories, collectively define the system's capabilities and user interactions.
 
-1. Functional Requirements
+**Functional Requirements**
 
 a. Acceptance of Student Submissions
 At the forefront of functional requirements is the efficient acceptance of zipped files containing student submissions. This primary functionality ensures a seamless entry point for students to submit their assignments, laying the foundation for subsequent processing and evaluation.
@@ -28,5 +28,10 @@ The system's scalability and resilience are guaranteed via a specific test suite
 g. GitHub Repository for Code Storage
 One essential functional need that emphasizes version control and collaborative development methods is code storage on a GitHub repository. This guarantees that the project will always be accessible, well-organized, and welcomes team contributions.
 
-2. Non-Functional Requirements
+**Non-Functional Requirements**
 Giving precise feedback to students is important for providing them with relevant feedback. Additionally, it must be capable of efficiently handling zero or more entries.
+
+### Use Cases
+teams, acting as users, start by submitting zipped files for Assignment 1. The system then processes and evaluates the Java classes within these submissions. This evaluation covers key aspects like naming conventions, data types, and method behavior.
+
+After the assessment, the system generates a clear PDF report, listing test results and offering feedback for improvement. This report is conveniently placed alongside the original Java files, making it easy for teams to access and understand their performance.
