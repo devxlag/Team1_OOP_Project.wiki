@@ -1,5 +1,8 @@
 # Analysis of Automated Judge System for Object-Oriented Programming 1 Assignments
-In the realm of academia, where the continual growth of programming skills is paramount, the development of an Automated Judge System for Object-Oriented Programming 1 emerges as a pivotal initiative. This analysis delves into the intricacies of the project, delineating major requirements and use cases that will shape the system's functionality and user experience. By examining functional and non-functional requirements, user profiles, potential risks, and dependencies, this analysis serves as a comprehensive roadmap for the design and development phases. As the system aims to streamline the evaluation process and provide timely, detailed feedback to students, the intricacies of submission handling, comprehensive evaluation, and user-centric design come to the forefront. 
+Among academics, where it is critical to always improve one's programming abilities, creating an Automated Judge System for Object-Oriented Programming 1 is a critical project. This study dives into the specifics of the project, outlining the Major Requirements and Use Cases that will influence the functionality and user experience of the system. This study provides a thorough roadmap for the design and development phases by looking at user profiles, dependencies, functional and non-functional needs, and possible risks. User-centric design, thorough review, and the complexities of managing submissions are prioritized as the system seeks to expedite the evaluation process and give students rapid, comprehensive feedback. 
+
+
+
 
 ##  Major Requirements and Use Cases
 Major Requirements and Use Cases
