@@ -28,7 +28,7 @@ The system's scalability and resilience are guaranteed via a specific test suite
 g. GitHub Repository for Code Storage
 Code storage on a GitHub repository stands as an imperative functional requirement, emphasizing version control and collaborative development practices. This ensures that the project remains organized, accessible, and open to collaborative contributions.
 
-2. Non-Functional Requirements
+### Non-Functional Requirements
 The system must fulfill non-functional requirements that highlight its overall functionality and user experience in addition to its functional needs.
 
 The non-functional needs are highlighted by the system's dedication to correctness as the top evaluation priority and its capacity to manage zero or more submissions with ease. All these aspects work together to make the Automated Judge System dependable, accurate, and easy to use. 
