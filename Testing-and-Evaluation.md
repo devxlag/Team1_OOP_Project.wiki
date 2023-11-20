@@ -1,5 +1,5 @@
 ## Test Cases and Suites
-To guarantee the robustness and correctness of the automated judge system, comprehensive test cases and suites have been developed. These test cases, available in the project's GitHub repository under the path src/test/java/team1project, cover various aspects of the assignment evaluation process. From ensuring adherence to coding conventions to validating the expected behavior of methods and classes, the functionality test cases provide a comprehensive examination of the system's capabilities.
+To guarantee the robustness and correctness of the automated judge system, comprehensive test cases and suites have been developed. These test cases and suites, available in the project's GitHub repository under the path src/test/java/team1project, cover various aspects of the assignment evaluation process. From ensuring adherence to coding conventions to validating the expected behavior of methods and classes, the functionality test cases provide a comprehensive examination of the system's capabilities.
    
 ## Issue: Test Results Inconsistency with JUnitCore   
 
