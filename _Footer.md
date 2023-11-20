@@ -33,9 +33,10 @@ The system must fulfill non-functional requirements that highlight its overall f
 
 The non-functional needs are highlighted by the system's dedication to correctness as the top evaluation priority and its capacity to manage zero or more submissions with ease. All these aspects work together to make the Automated Judge System dependable, accurate, and easy to use. 
 
-### Use Cases
+### Use Case
 Team members, acting as users, start by submitting zipped files for Assignment 1. The system then processes and evaluates the Java classes within these submissions. This evaluation covers key aspects like naming conventions, data types, and method behavior.
-After the assessment, the system generates a clear PDF report, listing test results and offering feedback for improvement.
+After the assessment, the user views a clear pdf report with their student ID that is generated at the same location as the Java files.
+
 
 ### Target students
 Primary users are students enrolled in Object-Oriented Programming 1 courses. The system caters to users with varying levels of programming expertise, ensuring a valuable learning experience.
