@@ -4,8 +4,21 @@ In this section, we explore the real-world applications of putting into practice
 
 
 ## How to run the automated judge system
-1. Clone the Repository:
-Begin by cloning the GitHub repository using the following url 
+
+1. Open Project in Visual Studio Code:
+    Launch Visual Studio Code
+    Select Source Control
+    cloning the GitHub repository using the following URL: https://github.com/devxlag/Team1_OOP_Project.git
+2. Install Extensions 
+Check if the required extensions are installed, such as the Java Extension Pack for Java projects. 
+You can install it from the Extensions view
+
+3. 
+
+
+
+
+
 
 setup Requirments 
 - clone the repository on GitHub
