@@ -1,4 +1,4 @@
-Analysis of Automated Judge System for Object-Oriented Programming 1 Assignments
+# Analysis of Automated Judge System for Object-Oriented Programming 1 Assignments
 
 In the context of higher education, where the development of programming abilities is a critical life skill, creating an Automated Judge System for the Object-Oriented Programming 1 assignment is a core project. In-depth project details are covered in this analysis, along with the main use cases and requirements that will influence the functionality and user experience of the system. This study functions as a thorough road map for the design and development stages by looking at functional and non-functional requirements, user profiles, potential risks, and dependencies. The intricacies of processing submissions, thorough evaluation, and user-centric design are highlighted by the system's goal to expedite the evaluation process and give students quick, comprehensive feedback.
 
