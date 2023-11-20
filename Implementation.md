@@ -48,5 +48,3 @@ Check for the presence of essential extensions, particularly the Java Extension 
 
 6. Assignment Files:
 Prepare assignment files in a zipped format. The automated judge system will prompt you to select the assignment to be submitted during runtime.
-
-7. 
