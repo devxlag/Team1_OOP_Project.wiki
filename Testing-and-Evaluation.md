@@ -1,6 +1,13 @@
 ## Test Cases and Suites
-To guarantee the robustness and correctness of the automated judge system, comprehensive test cases and suites have been developed. These test cases and suites, available in the project's GitHub repository under the path src/test/java/team1project, cover various aspects of the assignment evaluation process. From ensuring adherence to coding conventions to validating the expected behavior of methods and classes, the functionality test cases provide a comprehensive examination of the system's capabilities.                        
+To ensure that our automated judge system is functional, comprehensive test cases and suites have been developed. These test cases and suites, available in the project's GitHub repository under the path src/test/java/team1project, cover various aspects of the assignment evaluation process. From ensuring adherence to coding conventions to validating the expected behavior of methods and classes, the functionality test cases provide a comprehensive examination of the system's capabilities.                        
    
+1. In the first test case, a successful submission and evaluation are simulated. A student submits a well-formed, zipped file containing properly formatted Java files. The automated judge system then extracts and processes the files, conducting a thorough evaluation of Java classes based on coding conventions, method behavior, and inheritance hierarchies. The system generates a detailed PDF report listing both passed and failed test cases, along with assigned marks per Java class. The overall score is calculated, and the report is stored in the same directory as the student's Java files, tagged with their ID.
+
+2. The second test case involves a partially correct assignment submission. The student submits a zipped file with a partially correct assignment, including a naming convention error and multiple code issues. The automated judge system detects and notifies the naming convention error, attempting to process the code. However, it encounters multiple errors during evaluation. The student receives feedback on both the naming convention issue and code errors, and no overall score is calculated due to the assignment's incomplete nature.
+
+3. In the third test case, an invalid assignment submission is simulated. The student submits a zipped file containing TXT files instead of Java program files. The automated judge system identifies the file format mismatch and notifies the student of the invalid file format. As evaluation cannot be completed due to the absence of Java files, the student receives guidance on the correct submission format.
+
+
 ## Issue: Test Results Inconsistency with JUnitCore   
 (Main Developer: Devon Murray)
 
