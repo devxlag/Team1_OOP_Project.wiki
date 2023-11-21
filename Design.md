@@ -96,3 +96,5 @@ _Abstractions are favored over concrete details:_
 * High-level modules, like the Evaluator facade, depend on abstractions rather than specific details. This strategic dependency on abstractions, such as subsystem components and interfaces, enhances flexibility and reduces dependencies.
 
 * In the Observer pattern, seen in the Evaluator, this principle ensures that high-level modules rely on abstract observer interfaces, facilitating easier adaptation to changes.
+
+![](https://app.diagrams.net/#G1TcAOzeEbTuRqyQJR5enE3cMxVjAyq90R)
