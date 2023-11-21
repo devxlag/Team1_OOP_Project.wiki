@@ -1,7 +1,7 @@
 
 # Design patterns used, Conformance to SOLID, Class Diagram
 
-# The Design Patterns used are the Composite, Facade, and Observer patterns.
+# The Design Patterns used are the Composite, Facade, Observer and Decorator patterns.
 **Composite Pattern:**
 The Composite pattern allows treating individual objects (leaves) and compositions of objects (composites) uniformly. This allows clients to treat both composites and individual objects identically. 
 In the code, ZipFile represents a composite that contains JavaFiles (leaves). Both ZipFile and JavaFile implement the AbstractFile interface, allowing clients to treat them uniformly.
@@ -98,4 +98,4 @@ _Abstractions are favored over concrete details:_
 
 * In the Observer pattern, seen in the Evaluator, this principle ensures that high-level modules rely on abstract observer interfaces, facilitating easier adaptation to changes.
 
-![](https://app.diagrams.net/#G1TcAOzeEbTuRqyQJR5enE3cMxVjAyq90R)
+# Class Diagram
