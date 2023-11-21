@@ -3,7 +3,7 @@ In this section, we explore the real-world applications of putting into practice
    
 ## How to Run the Automated Judge System
 
-1.Launch Visual Studio Code.
+1. Launch Visual Studio Code.
 Access the Source Control tab.
 Clone the GitHub repository using the URL: https://github.com/devxlag/Team1_OOP_Project.git.
 Install Extensions:
