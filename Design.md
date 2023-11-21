@@ -1,3 +1,5 @@
+
+![signature](https://github.com/devxlag/Team1_OOP_Project/assets/104084504/5bed63cf-46a9-401d-880b-0b843b90b9fc)
 Design patterns used, Conformance to SOLID, Class Diagram
 
 # The Design Patterns used are the Composite, Facade, and Observer patterns.
