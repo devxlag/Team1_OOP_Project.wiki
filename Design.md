@@ -1,5 +1,5 @@
 
-##Design patterns used, Conformance to SOLID, Class Diagram
+# Design patterns used, Conformance to SOLID, Class Diagram
 
 # The Design Patterns used are the Composite, Facade, and Observer patterns.
 **Composite Pattern:**
