@@ -1,6 +1,3 @@
-
-![OOP2_Team1_Project drawio (1)](https://github.com/devxlag/Team1_OOP_Project/assets/133901698/93d12969-ec06-472a-addb-239c8b6a37a6)
-
 # Design patterns used, Conformance to SOLID, Class Diagram
 
 # The Design Patterns used are the Composite, Facade, Observer and Decorator patterns.
@@ -101,3 +98,4 @@ _Abstractions are favored over concrete details:_
 * In the Observer pattern, seen in the Evaluator, this principle ensures that high-level modules rely on abstract observer interfaces, facilitating easier adaptation to changes.
 
 # Class Diagram
+![OOP2_Team1_Project drawio (1)](https://github.com/devxlag/Team1_OOP_Project/assets/133901698/93d12969-ec06-472a-addb-239c8b6a37a6)
