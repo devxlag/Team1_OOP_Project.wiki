@@ -1,6 +1,6 @@
 #  Automated Judge System for Object-Oriented Programming One Java Assignments
 
-**Project Team:**
+### **Project Team:**
 
 Stevie Harrypersad Singh - 816031548
 
@@ -18,7 +18,7 @@ Myah Small -816026988
 
 ## **Project Scope and Purpose**
 
-> The primary goal is to streamline the assignment evaluation process, providing quicker and more consistent feedback to students and faculty members.
+> This project aims to simplify the evaluation of Object-Oriented Programming 1 assignments in higher education. By creating an Automated Judge System, our goal is to expedite the assessment process, providing timely and consistent feedback to students.
 
 Key objectives include:
 
@@ -31,11 +31,7 @@ Key objectives include:
 
 **Concrete Software Deliverables:**   
 
-* A complete and operational software system capable of accepting, processing, and evaluating Java assignments in compliance with predefined assignment specifications   
-* Detailed PDF Reports: The system will generate well-structured PDF reports for each student submission, containing feedback and an overall score.   
-* The software project will be packaged as a Maven project, making it easier to manage dependencies and build processes.   
-* A comprehensive test suite of classes for system evaluation   * * 
-* Documentation on system usage.
+Our project aims to deliver a complete and operational software system, detailed PDF reports for each submission, a Maven-packaged project for streamlined management, a comprehensive test suite for system evaluation, and documentation on system usage.
 
 **Project Constraints:**
 * Supported Submissions:
