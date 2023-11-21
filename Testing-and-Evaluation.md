@@ -3,6 +3,7 @@ To guarantee the robustness and correctness of the automated judge system, compr
    
 ## Issue: Test Results Inconsistency with JUnitCore   
 (Main Developer: Devon Murray)
+
 Description: 
 I observed an unexpected behavior in my testing process where the test results from the initial submission persistently influence subsequent submissions. Initially, I suspected that the state of my submission object wasn't resetting properly during each iteration of the outer loop, which calls the runTests method. Despite attempts to set objects to null, the issue persisted. After further investigation, I hypothesized that the JUnitCore instance might be retaining state across test runs.   
 
