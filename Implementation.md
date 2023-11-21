@@ -18,7 +18,7 @@ Ensure Java and Maven are Installed:
 bash: java -version, mvn -version
 
 4. Run the Automated Judge System:
-Navigate to the SubmissionProcessor class.
+Navigate to the AutomatedJudgedSystem class.
 Left-click on the file and select "Run Code" from the context menu.
 Follow the Prompt:
 
