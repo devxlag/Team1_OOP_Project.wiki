@@ -98,4 +98,4 @@ _Abstractions are favored over concrete details:_
 
 * In the Observer pattern, seen in the Evaluator, this principle ensures that high-level modules rely on abstract observer interfaces, facilitating easier adaptation to changes.
 
-# Class Diagram
+## Class Diagram
