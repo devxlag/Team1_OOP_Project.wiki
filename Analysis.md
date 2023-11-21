@@ -1,5 +1,3 @@
-In the context of higher education, where the development of programming abilities is a critical life skill, creating an Automated Judge System for the Object-Oriented Programming 1 assignment is a core project. In-depth project details are covered in this analysis, along with the main use cases and requirements that will influence the functionality and user experience of the system. This study functions as a thorough road map for the design and development stages by looking at functional and non-functional requirements, user profiles, potential risks, and dependencies. The intricacies of processing submissions, thorough evaluation, and user-centric design are highlighted by the system's goal to expedite the evaluation process and give students quick, comprehensive feedback.   
-   
 # Major Requirements and Use Cases   
 
 ## Functional Requirements   
@@ -26,8 +24,18 @@ The system must fulfill non-functional requirements that highlight its overall f
    
 The non-functional needs are highlighted by the system's dedication to correctness as the top evaluation priority and its capacity to manage zero or more submissions with ease. All these aspects work together to make the Automated Judge System dependable, accurate, and easy to use.   
    
-## Use Cases   
-Team members, acting as users, start by submitting zipped files for Assignment 1. The system then processes and evaluates the Java classes within these submissions. This evaluation covers key aspects like naming conventions, data types, and method behavior. After the assessment, the system generates a clear PDF report, listing test results and offering feedback for improvement.   
+  
+## Use Case: Assignment Submission Processing   
+
+**Actors:**   
+* Student
+* Automated Judge System   
    
-### Target students   
+**Type:** Primary    
+
+### Description:   
+The student submits a zipped file containing Java program files for Assignment 1. The Automated Judge System extracts and processes the files, and conducts a thorough evaluation of naming conventions, data types, method behavior, and inheritance hierarchies. A well-structured PDF report is then generated, presenting detailed test results and constructive feedback. The system calculates an overall score using the assignment rubric and stores the report in the same directory, tagged with the student ID for easy identification. If the student submits a corrupted or unsupported zipped file, the Automated Judge System detects the issue, notifies the student, and refrains from further processing or evaluation.
+  
+   
+## Target students   
 Primary users are students enrolled in Object-Oriented Programming 1 courses. The system caters to users with varying levels of programming expertise, ensuring a valuable learning experience.   
