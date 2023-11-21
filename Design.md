@@ -1,7 +1,5 @@
-# Design patterns used, Conformance to SOLID, Class Diagram
-
 # The Design Patterns used are the Composite, Facade, Observer and Decorator patterns.
-**Composite Pattern:**
+**Composite Pattern:**   
 The Composite pattern allows treating individual objects (leaves) and compositions of objects (composites) uniformly. This allows clients to treat both composites and individual objects identically. 
 In the code, ZipFile represents a composite that contains JavaFiles (leaves). Both ZipFile and JavaFile implement the AbstractFile interface, allowing clients to treat them uniformly.
 Benefits:
@@ -90,7 +88,7 @@ _In the code, all interfaces are tailored to specific needs, promoting a clear s
 * Decorator interfaces are designed with specific responsibilities, ensuring that implementing classes only include methods relevant to their roles.   
    
 
-**Dependency Inversion Principle (DIP):**
+**Dependency Inversion Principle (DIP):**   
 _Abstractions are favored over concrete details:_   
    
 * High-level modules, like the Evaluator facade, depend on abstractions rather than specific details. This strategic dependency on abstractions, such as subsystem components and interfaces, enhances flexibility and reduces dependencies.
