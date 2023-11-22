@@ -1,12 +1,15 @@
 # The Design Patterns used are the Composite, Facade, Observer and Decorator patterns.
 **Composite Pattern:**   
 The Composite pattern allows treating individual objects (leaves) and compositions of objects (composites) uniformly. This allows clients to treat both composites and individual objects identically. 
-In the code, ZipFile represents a composite that contains JavaFiles (leaves). Both ZipFile and JavaFile implement the AbstractFile interface, allowing clients to treat them uniformly.
+In the code, ZipFile represents a composite that contains JavaFiles (leaves). Both ZipFile and JavaFile implement the AbstractFile interface, allowing clients to treat them uniformly. 
 Benefits:
 * 	Enables treating individual objects and compositions of objects uniformly. 
 * 	Simple and flexible object structure 
 * 	Simplifies the client code that interacts with objects uniformly, whether they are composites or leaves.
 * 	Reduces complexity by composing objects recursively
+
+Class Links:
+[Component (AbstractFile)](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/AbstractFile.java), [Leaf (JavaFile)](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/JavaFile.java), [Composite ( ZipFile)](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/ZipFile.java)
 
 **Facade Pattern:**  
 The Facade pattern provides a simple interface to a complex subsystem. It decouples clients from the internal components of the subsystem.
