@@ -104,8 +104,9 @@ _Abstractions are favored over concrete details:_
 
 
 # Evaluator Class Missing JavaDoc
-//Evaluator class implements the Facade design pattern to simplify access to a complex subsystem.
 
+````java
+//Evaluator class implements the Facade design pattern to simplify access to a complex subsystem.
 public class Evaluator implements EvaluatorSubject {
 
     // Subsystem components
@@ -230,3 +231,4 @@ public class Evaluator implements EvaluatorSubject {
         // ...
     }
 }
+````
