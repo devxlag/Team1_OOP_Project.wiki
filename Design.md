@@ -13,13 +13,28 @@ Class Links:
 
 **Facade Pattern:**  
 The Facade pattern provides a simple interface to a complex subsystem. It decouples clients from the internal components of the subsystem.
-In the code, Evaluator represents a facade that provides simple access to the subsystem comprising ScoreCalculator, Feedback, PDFBaseDecorator, ZipSubmissionProcessor, DummyFileGenerator, TestRunner, JavaFileCompiler, Submission, TestResult, ZipFile, JavaFile, and AbstractFile. 
+In the code, Evaluator represents a facade that provides simple access to the subsystem comprising ScoreCalculator, Feedback, PDFBaseDecorator, ZipSubmissionProcessor, DummyJavaFileGenerator, TestRunner, JavaFileCompiler, Submission, TestResult, ZipFile, JavaFile, and AbstractFile. 
 Benefits: 
 * 	Decouples the client from the complexities of the subsystem, promoting flexibility and maintainability.   
 * 	Provides a unified and simplified interface to a set of interfaces in a subsystem.   
 * 	Promotes weak coupling between subsystem and client.   
 * 	More readable, maintainable client code.   
 * 	Reduces the complexity and dependencies for the client code.   
+   
+Class Links:
+[Evaluator (Concrete Subject)](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/Evaluator.java)
+[Feedback](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/Feedback.java)
+[PDFBaseDecorator](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/PDFBaseDecorator.java)
+[ZipSubmissionProcessor](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/ZipSubmissionProcessor.java)
+[DummyJavaFileGenerator](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/DummyJavaFileGenerator.java)
+[TestResult](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/TestResult.java)
+[TestRunner](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/TestRunner.java)
+[JavaFileCompiler](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/JavaFileCompiler.java)
+[Submission](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/Submission.java)
+[ZipFile](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/ZipFile.java)
+[JavaFile](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/JavaFile.java)
+[AbstractFile](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/AbstractFile.java)
+
 
 **Observer Pattern:**  
 The Observer pattern defines one-to-many dependencies between objects to allow one object (subject) to notify other objects (observers) about state changes.
@@ -29,6 +44,15 @@ Benefits:
 * 	Facilitates distribution of event handling
 * 	Allows real-time updates to multiple objects based on changes in the subject
 * Flexible notification mechanisms
+
+Class Links:
+[Evaluator (Concrete Subject)](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/Evaluator.java)
+[EvaluatorSubject](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/EvaluatorSubject.java)
+[EvaluatorObserver](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/EvaluatorObserver.java)
+[ScoreCalculator](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/ScoreCalculator.java)
+[Feedback](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/Feedback.java)
+[PDFBaseDecorator](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/PDFBaseDecorator.java)
+[ZipSubmissionProcessor](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/ZipSubmissionProcessor.java)
 
 **Decorator Pattern:**   
 The Decorator pattern dynamically adds responsibilities to an object without modifying its code. It provides flexibility to enhance functionality.
@@ -40,6 +64,11 @@ Benefits:
 * 	Enhances flexibility and subclassing.
 * 	Conforms to the open/closed principle by allowing the addition of new decorators without modifying existing code.
 	
+Class Links:
+[FeedbackFormatDecorator](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/FeedbackFormatDecorator.java)
+[PDFBaseDecorator](https://github.com/devxlag/Team1_OOP_Project/blob/a842ba907bd403fc49e6bd4a19efeb860eb0f24f/src/main/java/team1project/PDFBaseDecorator.java)
+
+
 By applying the Composite, Facade, Observer, and Decorator design patterns, the code achieves increased flexibility, maintainability, extensibility, and a clear separation of concerns.
 
 ## Conformance to SOLID
