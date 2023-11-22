@@ -9,7 +9,7 @@ To ensure that our automated judge system is functional, comprehensive test case
 
 ## Test Suite
 
-In our project, we have a comprehensive test suite named `TestSuite`. This suite is designed to thoroughly test various components of our codebase. Below is the code for our test suite:
+The following is a standalone test suite, named TestSuite, designed to thoroughly test various components:
 
 ```java
 package team1project;
