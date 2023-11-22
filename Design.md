@@ -23,9 +23,9 @@ The Observer pattern defines one-to-many dependencies between objects to allow o
 In the code, Evaluator implements the EvaluatorSubject interface. ScoreCalculator, Feedback, PDFBaseDecorator and ZipSubmissionProcessor implement the EvaluatorObserver interface. This allows the Evaluator to notify the other objects about state changes.
 Benefits:
 * 	Promotes loose coupling between the subject (Evaluator) and its observers (ScoreCalculator, Feedback, PDFBaseDecorator, ZipSubmissionProcessor).
-*Flexible notification mechanism
 * 	Facilitates distribution of event handling
 * 	Allows real-time updates to multiple objects based on changes in the subject
+* Flexible notification mechanisms
 
 **Decorator Pattern:**   
 The Decorator pattern dynamically adds responsibilities to an object without modifying its code. It provides flexibility to enhance functionality.
@@ -100,9 +100,8 @@ _Abstractions are favored over concrete details:_
 ![OOP2_Team1_Project drawio (1)](https://github.com/[Class Diagram](https://drive.google.com/file/d/1TcAOzeEbTuRqyQJR5enE3cMxVjAyq90R/view?usp=sharing)devxlag/Team1_OOP_Project/assets/133901698/93d12969-ec06-472a-addb-239c8b6a37a6)
 
 
-# Evaluator Pattern Missing JavaDoc
-
-// Evaluator class implements the Facade design pattern to simplify access to a complex subsystem.
+# Evaluator Class Missing JavaDoc
+//Evaluator class implements the Facade design pattern to simplify access to a complex subsystem.
 
 public class Evaluator implements EvaluatorSubject {
 
