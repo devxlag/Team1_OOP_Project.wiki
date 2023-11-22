@@ -97,3 +97,132 @@ _Abstractions are favored over concrete details:_
 
 # Class Diagram
 ![OOP2_Team1_Project drawio (1)](https://github.com/[Class Diagram](https://drive.google.com/file/d/1TcAOzeEbTuRqyQJR5enE3cMxVjAyq90R/view?usp=sharing)devxlag/Team1_OOP_Project/assets/133901698/93d12969-ec06-472a-addb-239c8b6a37a6)
+
+
+# Evaluator Pattern Missing JavaDoc
+
+// Evaluator class implements the Facade design pattern to simplify access to a complex subsystem.
+public class Evaluator implements EvaluatorSubject {
+
+    // Subsystem components
+    private ZipFile compositeTreeRoot;
+    private File zipFile;
+    private DummyJavaFileGenerator dummyJavaFileGenerator;
+    private EvaluatorObserver zipObserver;
+    private EvaluatorObserver scoreObserver;
+    private EvaluatorObserver feedbackObserver;
+    private EvaluatorObserver pdfObserver;
+    private Submission submission;
+    private static String mainDirectory = "src/main/java/team1project";
+    private ArrayList<String> requiredFiles;
+    private JavaFileCompiler javaFileCompiler;
+    private TestRunner testRunner;
+
+    // Constructor initializes required components.
+    public Evaluator() {
+        requiredFiles = new ArrayList<>();
+        requiredFiles.add("Passenger.java");
+        // ... (other required files)
+        javaFileCompiler = new JavaFileCompiler();
+        testRunner = new TestRunner();
+        dummyJavaFileGenerator = new DummyJavaFileGenerator();
+    }
+
+    // Registers observers for different aspects of the evaluation process.
+    public void registerObservers() {
+        registerObserver(new ZipSubmissionProcessor(requiredFiles));
+        registerObserver(new ScoreCalculator(requiredFiles));
+        registerObserver(new Feedback());
+        registerObserver(new FeedbackFormatDecorator());
+    }
+
+    // Setters and getters for various components.
+
+    // Processes the submitted zip file and triggers the evaluation.
+    public void processSubmissionFile(File zipFile) throws IOException {
+        // ...
+    }
+
+    // Evaluates the submissions by traversing the composite tree structure.
+    public boolean evaluate() throws IOException {
+        // ...
+    }
+
+    // Traverses files in the composite tree and evaluates each submission.
+    private boolean traverseFiles(List<AbstractFile> children, File directory) throws IOException {
+        // ...
+    }
+
+    // Initializes a submission based on the contents of the zip file.
+    private boolean initializeSubmission(String directory, String fileName, ArrayList<String> submittedFileNames) {
+        // ...
+    }
+
+    // Cleans the target directory by deleting specific files.
+    private static void cleanTargetDirectory(String targetDirectory) {
+        // ...
+    }
+
+    // Runs tests on compiled Java files.
+    private void runTests() {
+        // ...
+    }
+
+    // Writes Java files to the temporary directory.
+    private boolean writeJavaFile(AbstractFile node, File directory) throws IOException {
+        // ...
+    }
+
+    // Checks clean code metrics for submitted Java files.
+    private void checkCleanCode(ArrayList<String> submittedFileNames, List<AbstractFile> children) {
+        // ...
+    }
+
+    // Returns a list of files to be compiled.
+    public List<String> getFilesToCompile() {
+        // ...
+    }
+
+    // Notifies observers based on their types.
+    @Override
+    public void notifyObservers(EvaluatorObserver observer) {
+        // ...
+    }
+
+    // Registers an observer based on its type.
+    @Override
+    public void registerObserver(EvaluatorObserver observer) {
+        // ...
+    }
+
+    // Removes an observer based on its type.
+    @Override
+    public void removeObserver(EvaluatorObserver observer) {
+        // ...
+    }
+
+    // Resets the system by generating dummy Java files.
+    private void reset() {
+        // ...
+    }
+
+    // Extracts ID from the file name using regular expressions.
+    private static String extractIdFromFileName(String fileName) {
+        // ...
+    }
+
+    // Extracts information from the file name using regular expressions.
+    private static String[] extractInfoFromFileName(String fileName) {
+        // ...
+    }
+
+    // Notifies the client using a simple dialog box.
+    private static void notifyClient(String infoMessage, String titleBar) {
+        // ...
+    }
+
+    // A method for testing purposes to generate mock data.
+    public void mockDataTest() {
+        // ...
+    }
+}
