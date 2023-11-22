@@ -48,7 +48,7 @@ No dynamic test case generation.
 
 The specification format must follow an established structure for accurate grading.   
 Alterations to the structure of the specifications will impact evaluation consistency.   
-Assignments will be assessed according to the specifications provided.   
+Assignments will be assessed according to the specifications provided (COMP 2603 Assignment 1 Spec 2023).   
 
 * **Structured Feedback:**
 
