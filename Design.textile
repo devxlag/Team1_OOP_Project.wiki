@@ -23,7 +23,7 @@ The Observer pattern defines one-to-many dependencies between objects to allow o
 In the code, Evaluator implements the EvaluatorSubject interface. ScoreCalculator, Feedback, PDFBaseDecorator and ZipSubmissionProcessor implement the EvaluatorObserver interface. This allows the Evaluator to notify the other objects about state changes.
 Benefits:
 * 	Promotes loose coupling between the subject (Evaluator) and its observers (ScoreCalculator, Feedback, PDFBaseDecorator, ZipSubmissionProcessor).
-*       Flexible notification mechanism
+*Flexible notification mechanism
 * 	Facilitates distribution of event handling
 * 	Allows real-time updates to multiple objects based on changes in the subject
 
