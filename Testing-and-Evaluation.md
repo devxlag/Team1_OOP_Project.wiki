@@ -5,8 +5,7 @@ To ensure that our automated judge system is functional, comprehensive test case
 
 2. The second test case involves a partially correct assignment submission. The student submits a zipped file with a partially correct assignment, including a naming convention error and multiple code issues. The automated judge system will attempt to process the code However, it encounters multiple errors during evaluation. The student will receive feedback on code errors. Due to the assignment's incomplete nature, a lower grade is calculated. The system will tag the PDF with the feedback, stating 'invalid name format'.
 
-3. In the third test case, an invalid assignment submission is simulated. The student submits a zipped file containing TXT files instead of Java program files. The automated judge system identifies the file format mismatch and notifies the student of the invalid file format. As evaluation cannot be completed due to the absence of Java files, the student receives guidance on the correct submission format.
-
+3. In the third test case, an invalid assignment submission is simulated. The student submits a zipped file containing TXT files instead of Java program files. The automated judge system cannot identify the file format mismatch, hence evaluation cannot be completed because of the absence of Java files. Consequently, no report is produced as the system relies on the submission of specific Java files.
 
 ## Issue: Test Results Inconsistency with JUnitCore   
 (Main Developer: Devon Murray)
