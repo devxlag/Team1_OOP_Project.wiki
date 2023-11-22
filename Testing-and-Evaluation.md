@@ -7,9 +7,43 @@ To ensure that our automated judge system is functional, comprehensive test case
 
 3. In the third test case, an invalid assignment submission is simulated. The student submits a zipped file containing TXT files instead of Java program files. The automated judge system cannot identify the file format mismatch, hence evaluation cannot be completed because of the absence of Java files. Consequently, no report is produced as the system relies on the submission of specific Java files.
 
+## Test Suite
+
+ This suite is designed to thoroughly test various components of our codebase. Below is the code for our test suite:
+
+```java
+package team1project;
+
+import org.junit.runner.RunWith;
+import org.junit.runners.Suite;
+
+@RunWith(Suite.class)
+@Suite.SuiteClasses({
+    ZipFIleTest.class,
+    FeedbackFormatDecoratorTest.class,
+    ZipSubmissionProcessorTest.class,
+    JavaFileTest.class,
+    ScoreCalculatorTest.class,
+    FeedBackTest.class,
+    CleanCodeCheckerTest.class,
+    DummyJavaFileGeneratorTest.class,
+    JavaFileCompilerTest.class,
+    PDFPrinterTest.class,
+    JavaFileTest.class,
+    SubmissionTest.class,
+    TestResultTest.class,
+})
+
+public class TestSuite {
+   // This class doesn't need to have any code; it serves as a holder for the test classes.
+}
+
+Integration Status: 
+
+Unfortunately, due to time constraints, the TestSuite couldn't be integrated into the codebase by the project's due date. However, we've documented each test class's purpose, ensuring that future development can seamlessly incorporate these tests to maintain code quality.
+
 ## Issue: Test Results Inconsistency with JUnitCore   
 (Main Developer: Devon Murray)
-
 
 Description: 
 I observed an unexpected behavior in my testing process where the test results from the initial submission persistently influence subsequent submissions. Initially, I suspected that the state of my submission object wasn't resetting properly during each iteration of the outer loop, which calls the runTests method. Despite attempts to set objects to null, the issue persisted. After further investigation, I hypothesized that the JUnitCore instance might be retaining state across test runs.   
