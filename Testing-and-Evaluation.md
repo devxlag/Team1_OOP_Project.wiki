@@ -9,7 +9,7 @@ To ensure that our automated judge system is functional, comprehensive test case
 
 ## Test Suite
 
- This suite is designed to thoroughly test various components of our codebase. Below is the code for our test suite:
+In our project, we have a comprehensive test suite named `TestSuite`. This suite is designed to thoroughly test various components of our codebase. Below is the code for our test suite:
 
 ```java
 package team1project;
@@ -17,6 +17,13 @@ package team1project;
 import org.junit.runner.RunWith;
 import org.junit.runners.Suite;
 
+/**
+ * TestSuite class serves as a holder for various JUnit test classes, creating a comprehensive test suite
+ * to verify the functionality and correctness of different components in the team1project package.
+ * This class doesn't require any code as it acts as a container for test classes.
+ *
+ *
+ */
 @RunWith(Suite.class)
 @Suite.SuiteClasses({
     ZipFIleTest.class,
@@ -33,14 +40,19 @@ import org.junit.runners.Suite;
     SubmissionTest.class,
     TestResultTest.class,
 })
-
 public class TestSuite {
-   // This class doesn't need to have any code; it serves as a holder for the test classes.
+    // This class doesn't need to have any code; it serves as a holder for the test classes.
 }
 
+```
 Integration Status: 
+Unfortunately, due to time constraints, the `TestSuite` couldn't be integrated into the codebase by the project's due date. Despite this limitation, we have diligently documented each test class's purpose. This documentation ensures that future development can seamlessly incorporate these tests to maintain and enhance code quality.
 
-Unfortunately, due to time constraints, the TestSuite couldn't be integrated into the codebase by the project's due date. However, we've documented each test class's purpose, ensuring that future development can seamlessly incorporate these tests to maintain code quality.
+However, to comprehensively test all JUnit tests included in the `TestSuite`, you can navigate to the root directory of the project in the terminal and run the following command:
+
+```bash
+mvn test
+```
 
 ## Issue: Test Results Inconsistency with JUnitCore   
 (Main Developer: Devon Murray)
