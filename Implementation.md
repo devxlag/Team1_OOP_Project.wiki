@@ -45,3 +45,22 @@ Check for the presence of essential extensions, particularly the Java Extension 
 
 6. Assignment Files:
 Prepare assignment files in a zipped format. The automated judge system will prompt you to select the assignment to be submitted during runtime.
+
+### Minor Issue:
+There is a spelling error in the Evaluator constructor that will cause a submitted "LuggageManagementSystem.java" file to not be extracted by the ZipSubmissionProcessor
+````java
+
+public Evaluator() {       
+        requiredFiles = new ArrayList<>();
+        requiredFiles.add("Passenger.java");
+        requiredFiles.add("Flight.java");
+        requiredFiles.add("LuggageSlip.java");
+        requiredFiles.add("LuggageManifest.java");
+        requiredFiles.add("LuggageManagmentSystem.java"); //add an 'e' to this word eg. LuggageManagementSystem.java
+
+        javaFileCompiler = new JavaFileCompiler();
+        testRunner = new TestRunner();
+        dummyJavaFileGenerator = new DummyJavaFileGenerator();
+
+    }
+````
