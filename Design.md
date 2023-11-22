@@ -31,7 +31,7 @@ Benefits:
 The Decorator pattern dynamically adds responsibilities to an object without modifying its code. It provides flexibility to enhance functionality.
 In the code, FeedbackFormatDecorator extends the PDFBaseDecorator which contains the PDFPrinter concrete component. This dynamically enhances the PDFPrinter with new data formatting functionality.
 Benefits: 
-* 	Allows the dynamic addition of new functionalities to objects.
+* 	Allows the dynamic addition of new functionalities to objects in terms of the PDFPrinter.
 * 	Supports flexible combinations of functionalities through the use of decorators.
 * 	Avoids subclassing complexity.
 * 	Enhances flexibility and subclassing.
